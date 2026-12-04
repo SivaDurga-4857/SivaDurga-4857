@@ -96,8 +96,8 @@ I'm passionate about Artificial Intelligence, Machine Learning, Generative AI, a
 📫 Connect With Me
 
 - GitHub: https://github.com/SivaDurga-4857
-- LinkedIn: Add your LinkedIn profile link here
-- Email: Add your professional email address here
+- LinkedIn: https://www.linkedin.com/in/siva-durga-palavalasa-756a4a342/
+- Email: sivadurgapalavalasa@gmail.com
 
 ⭐ Thanks for visiting my profile!
 
